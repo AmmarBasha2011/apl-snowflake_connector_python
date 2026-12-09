@@ -1,20 +1,20 @@
 {
-  "name": "snowflake_connector_python",
-  "package": "snowflake-connector-python",
-  "version": "1.0.0",
-  "title": "مكتبة snowflake_connector_python — مكتبة snowflake للغة APL للغة APL",
-  "description": "مكتبة snowflake للغة APL. كلمات عربية للغة APL تلف حزمة snowflake.",
-  "entry": "snowflake_connector_python_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "snowflake-connector-python"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "snowflake_connector_python"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-snowflake_connector_python"
+ "name": "snowflake_connector_python",
+ "package": "snowflake-connector-python",
+ "version": "1.0.0",
+ "title": "مكتبة snowflake_connector_python للغة APL",
+ "description": "مكتبة snowflake للغة APL. كلمات عربية للغة APL تلف حزمة snowflake.",
+ "entry": "snowflake_connector_python_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "snowflake-connector-python"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "snowflake_connector_python"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-snowflake_connector_python"
 }
